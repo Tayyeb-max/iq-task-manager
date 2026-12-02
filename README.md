@@ -2,8 +2,8 @@
 
 A small full-stack task manager: a responsive Next.js UI on top of a REST API and a PostgreSQL database. It also includes a page that uses the public GitHub REST API.
 
-- **Live demo:** https://iq-task-manager-omega.vercel.app
-- **GitHub integration page:** https://iq-task-manager-omega.vercel.app/integrations
+- **Live demo:** https://tasks.tayyabaslam.dev
+- **GitHub integration page:** https://tasks.tayyabaslam.dev/integrations
 
 | Task list | GitHub integration |
 | --- | --- |
