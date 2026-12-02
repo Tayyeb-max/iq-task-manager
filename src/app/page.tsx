@@ -1,3 +1,5 @@
+import { TaskBoard } from "@/components/tasks/task-board";
+
 export default function HomePage() {
-  return <h1 className="text-2xl font-semibold">Tasks</h1>;
+  return <TaskBoard />;
 }
