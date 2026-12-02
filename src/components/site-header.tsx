@@ -3,7 +3,10 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-const links = [{ href: "/", label: "Tasks" }];
+const links = [
+  { href: "/", label: "Tasks" },
+  { href: "/integrations", label: "GitHub" },
+];
 
 export function SiteHeader() {
   const pathname = usePathname();
