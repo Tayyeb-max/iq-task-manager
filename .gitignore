@@ -46,3 +46,6 @@ next-env.d.ts
 
 # local logs
 *.log
+
+# written by next dev
+AGENTS.md
